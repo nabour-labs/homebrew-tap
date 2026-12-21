@@ -2,28 +2,28 @@
 class Specjutsu < Formula
   desc "Makes AI coding agents prove their work: every spec scenario needs a failing test first"
   homepage "https://nabour-labs.github.io/specjutsu/"
-  version "0.7.2"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.7.2/sj-aarch64-apple-darwin.tar.gz"
-      sha256 "11b43ccb104dcb63782356f5defa42e30407a3f917e7c83814c9303e8c25faa5"
+      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.8.0/sj-aarch64-apple-darwin.tar.gz"
+      sha256 "1c4a8bcf7769b4d1eb372ec790a8b60b35df4cc3b18eb53bf786c2710952aa2a"
     end
     on_intel do
-      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.7.2/sj-x86_64-apple-darwin.tar.gz"
-      sha256 "5e223251a87176bfa96eef56fe2bf44142a09e1cce403b9976887867015f042b"
+      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.8.0/sj-x86_64-apple-darwin.tar.gz"
+      sha256 "225807215554d4ed3d9d29cd0a997b278e8c7dca0e0cd9a942315f91168e1bbf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.7.2/sj-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "85e0d71865b17acdde37ced2b3fdcabfd79ddba3df493a82a9dcf9eb5b3d0601"
+      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.8.0/sj-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8ce7d28b5e88f8240c3b3271c883663ad8b9250c9d0947d4e5d79fc1c291e99d"
     end
     on_intel do
-      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.7.2/sj-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d1f72d59a59de4822489392c25aeddc67db2327881d10ec3cd4fd956c9af893e"
+      url "https://github.com/nabour-labs/specjutsu/releases/download/v0.8.0/sj-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2be96aab1eef619309011cb2a7486c3921fe06383aab8050c27f6fb3ef4209cb"
     end
   end
 
